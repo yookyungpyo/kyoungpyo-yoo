@@ -1,0 +1,6 @@
+{
+  "name": "Ad Generator",
+  "description": "Upload a product photo and transform it into a stunning, campaign-ready advertisement. Choose from various styles and automatically generate compelling ad copy.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
